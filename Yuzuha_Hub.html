@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yuzuha Hub</title>
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Load Google Font: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-[#040406] text-white font-sans antialiased selection:bg-red-500/30 selection:text-red-200 min-h-screen relative overflow-x-hidden flex flex-col items-center">
+
+  <!-- Multi-Layered Atmospheric Background System -->
+  <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden" aria-hidden="true">
+    <!-- Deep Obsidian Base Gradient -->
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_#110c10_0%,_#040406_68%)]"></div>
+
+    <!-- Faint Architectural Perspective Grid with Soft Radial Mask -->
+    <div
+      class="absolute inset-0 opacity-[0.16]"
+      style="
+        background-image:
+          linear-gradient(to right, rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+          linear-gradient(to bottom, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+        background-size: 42px 42px;
+        mask-image: radial-gradient(ellipse 75% 65% at 50% 28%, #000 15%, transparent 80%);
+        -webkit-mask-image: radial-gradient(ellipse 75% 65% at 50% 28%, #000 15%, transparent 80%);
+      "
+    ></div>
+
+    <!-- Ambient Crimson Glow Behind Header Emblem -->
+    <div class="absolute -top-24 left-1/2 -translate-x-1/2 w-[500px] h-[340px] rounded-full bg-[#ef4444]/[0.11] blur-[115px]"></div>
+
+    <!-- Subtle Emerald & Gold Ambient Glows Behind Script Cards -->
+    <div class="absolute top-[34%] left-1/2 -translate-x-[65%] w-[360px] h-[260px] rounded-full bg-[#22c55e]/[0.045] blur-[110px]"></div>
+    <div class="absolute top-[56%] left-1/2 -translate-x-[30%] w-[380px] h-[280px] rounded-full bg-[#eab308]/[0.055] blur-[115px]"></div>
+
+    <!-- Subtle SVG Film Grain / Noise Overlay -->
+    <svg class="absolute inset-0 w-full h-full opacity-[0.035] mix-blend-overlay">
+      <filter id="obsidianNoise">
+        <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch" />
+      </filter>
+      <rect width="100%" height="100%" filter="url(#obsidianNoise)" />
+    </svg>
+
+    <!-- Multi-Layered Twinkling & Drifting Starfield Canvas -->
+    <canvas id="particleCanvas" class="absolute inset-0 w-full h-full"></canvas>
+  </div>
+
+  <!-- Main Centered Wrapper -->
+  <main class="relative z-10 w-full max-w-[460px] px-5 pt-10 pb-14 flex flex-col items-center">
+
+    <!-- Header Section: Circular Red-Bordered Logo + Two-Tone Title -->
+    <header class="w-full flex items-center justify-center gap-4 sm:gap-5 mb-7">
+      <!-- Circular Avatar with Crisp Red Border -->
+      <div class="relative w-[72px] h-[72px] sm:w-[76px] sm:h-[76px] rounded-full border-[2.5px] border-[#ef4444] bg-[#0a0a0a] flex items-center justify-center shrink-0 shadow-[0_0_20px_rgba(239,68,68,0.2)] overflow-hidden">
+        <!-- Uploaded Character Portrait Logo -->
+        <img
+          src="IMG_0237.jpeg"
+          alt="Yuzuha Hub Logo"
+          onerror="this.onerror=null;this.src='https://placehold.co/150x150/0a0a0a/ef4444?text=YH';"
+          class="w-full h-full object-cover object-top scale-110 contrast-110 select-none"
+        />
+      </div>
+
+      <!-- Brand Title matching CamScripter Hub two-tone pattern -->
+      <h1 class="text-[28px] sm:text-[32px] font-extrabold tracking-tight leading-none select-none">
+        <span class="text-white">Yuzu</span><span class="text-[#ef4444]">ha</span><span class="text-white"> Hub</span>
+      </h1>
+    </header>
+
+    <!-- Hero Subtitle -->
+    <section class="text-center text-[#9ca3af] text-[14.5px] sm:text-[15px] leading-[1.55] font-normal max-w-[380px] mb-9 px-1">
+      <p>Premium Roblox scripts built for performance, safety and clean UI.</p>
+      <p class="mt-0.5">No skids. No junk. Just real hub quality.</p>
+    </section>
+
+    <!-- Script Cards Stack -->
+    <section class="w-full flex flex-col gap-5" aria-label="Available Scripts">
+
+      <!-- Card 1: Murder Mystery 2 (Emerald Green Theme) -->
+      <article
+        role="button"
+        tabindex="0"
+        data-title="Murder Mystery 2"
+        data-tag="MM2 • Stable • Fast"
+        data-accent="#22c55e"
+        data-script='loadstring(game:HttpGet("https://raw.githubusercontent.com/FreezeTrade-Keyless/Mm2/refs/heads/main/Lua"))()'
+        class="script-card group w-full bg-[#111111] hover:bg-[#151515] border border-[#222222] hover:border-[#22c55e]/50 rounded-[20px] p-6 sm:p-7 cursor-pointer transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_10px_30px_rgba(34,197,94,0.08)] active:scale-[0.99] focus:outline-none focus:ring-2 focus:ring-[#22c55e]/60"
+      >
+        <div class="flex items-center gap-3 mb-2.5">
+          <span class="text-[22px] leading-none select-none" aria-hidden="true">🔪</span>
+          <h2 class="text-[20px] sm:text-[21px] font-bold text-[#22c55e] tracking-tight">
+            Murder Mystery 2
+          </h2>
+        </div>
+        <p class="text-[#9ca3af] text-[14.5px] leading-relaxed mb-5">
+          High-performance MM2 automation.
+        </p>
+        <div class="inline-flex items-center px-3.5 py-1.5 rounded-full border border-[#16a34a] bg-[#16a34a]/5 text-[#22c55e] text-[12.5px] font-medium tracking-wide">
+          MM2 &bull; Stable &bull; Fast
+        </div>
+      </article>
+
+      <!-- Card 2: Steal A Brainrot (Amber/Yellow Theme) -->
+      <article
+        role="button"
+        tabindex="0"
+        data-title="Steal A Brainrot"
+        data-tag="Steal Brainrot • Fast • Yellow"
+        data-accent="#eab308"
+        data-script='Loadstring(game:HttpGet("https://raw.githubusercontent.com/freckszenith-web/Steal-a-Brainrot/refs/heads/main/Lua"))()'
+        class="script-card group w-full bg-[#111111] hover:bg-[#151515] border border-[#222222] hover:border-[#eab308]/50 rounded-[20px] p-6 sm:p-7 cursor-pointer transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_10px_30px_rgba(234,179,8,0.08)] active:scale-[0.99] focus:outline-none focus:ring-2 focus:ring-[#eab308]/60"
+      >
+        <div class="flex items-center gap-3 mb-2.5">
+          <span class="text-[22px] leading-none select-none" aria-hidden="true">🤖</span>
+          <h2 class="text-[20px] sm:text-[21px] font-bold text-[#eab308] tracking-tight">
+            Steal A Brainrot
+          </h2>
+        </div>
+        <p class="text-[#9ca3af] text-[14.5px] leading-relaxed mb-5">
+          Fast and smooth automation.
+        </p>
+        <div class="inline-flex items-center px-3.5 py-1.5 rounded-full border border-[#eab308] bg-[#eab308]/5 text-[#eab308] text-[12.5px] font-medium tracking-wide">
+          Steal Brainrot &bull; Fast &bull; Yellow
+        </div>
+      </article>
+
+    </section>
+
+    <!-- Subtle Footer -->
+    <footer class="mt-12 text-center text-[#52525b] text-xs">
+      <p>&copy; 2026 Yuzuha Hub &bull; Tap any card to copy script</p>
+    </footer>
+
+  </main>
+
+  <!-- Interactive Script Loader Modal -->
+  <div
+    id="scriptModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm transition-opacity duration-200"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+  >
+    <div
+      id="modalPanel"
+      class="w-full max-w-[420px] bg-[#111111] border border-[#262626] rounded-[22px] p-6 shadow-2xl transform transition-all duration-200 scale-95 opacity-0"
+    >
+      <!-- Modal Header -->
+      <div class="flex items-start justify-between gap-3 mb-4">
+        <div>
+          <span id="modalBadge" class="inline-block text-[11px] font-semibold uppercase tracking-wider px-2.5 py-0.5 rounded-full border border-[#333333] text-[#9ca3af] mb-2">
+            Script Loader
+          </span>
+          <h3 id="modalTitle" class="text-xl font-bold text-white tracking-tight">
+            Script Name
+          </h3>
+        </div>
+        <button
+          id="closeModalBtn"
+          type="button"
+          class="p-2 -mr-1 -mt-1 rounded-xl text-[#9ca3af] hover:text-white hover:bg-[#1f1f1f] transition-colors cursor-pointer"
+          aria-label="Close modal"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <p class="text-xs text-[#9ca3af] mb-3">
+        Execute this loadstring inside your Roblox executor:
+      </p>
+
+      <!-- Code Box -->
+      <div class="relative bg-[#070707] border border-[#222222] rounded-xl p-3.5 mb-5">
+        <pre class="text-[12.5px] font-mono text-gray-200 overflow-x-auto whitespace-pre-wrap break-all leading-relaxed select-all"><code id="modalScriptCode">loadstring(game:HttpGet("https://yuzuhahub.github.io/loader.lua"))()</code></pre>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="flex items-center gap-3">
+        <button
+          id="copyScriptBtn"
+          type="button"
+          class="flex-1 py-3 px-4 rounded-xl bg-[#ef4444] hover:bg-[#dc2626] active:scale-[0.98] text-white font-semibold text-sm transition-all flex items-center justify-center gap-2 shadow-[0_4px_20px_rgba(239,68,68,0.25)] cursor-pointer"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+          </svg>
+          <span>Copy Script</span>
+        </button>
+        <button
+          id="cancelModalBtn"
+          type="button"
+          class="py-3 px-4 rounded-xl bg-[#1a1a1a] hover:bg-[#242424] text-[#d1d5db] font-medium text-sm transition-colors cursor-pointer"
+        >
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div
+    id="toast"
+    class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[60] pointer-events-none opacity-0 translate-y-3 transition-all duration-200"
+  >
+    <div class="flex items-center gap-2 bg-[#161616] border border-[#2e2e2e] text-white text-sm font-medium px-4 py-2.5 rounded-full shadow-2xl">
+      <span class="w-2 h-2 rounded-full bg-[#22c55e]"></span>
+      <span id="toastMessage">Script copied to clipboard!</span>
+    </div>
+  </div>
+
+  <script>
+    // ==========================================
+    // 1. Multi-Layered Twinkling & Drifting Starfield
+    // ==========================================
+    (function initParticles() {
+      const canvas = document.getElementById('particleCanvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+
+      let width = 0;
+      let height = 0;
+      let particles = [];
+
+      // Subtle color accents matching Yuzuha Hub's obsidian, crimson, and gold palette
+      const starColors = [
+        { r: 255, g: 255, b: 255 }, // Crisp White (majority)
+        { r: 255, g: 255, b: 255 },
+        { r: 255, g: 255, b: 255 },
+        { r: 252, g: 165, b: 165 }, // Soft Crimson Tint
+        { r: 253, g: 224, b: 71 },  // Soft Gold Tint
+      ];
+
+      function resizeCanvas() {
+        width = canvas.width = window.innerWidth;
+        height = canvas.height = window.innerHeight;
+      }
+
+      function createParticles() {
+        const count = Math.min(Math.floor((width * height) / 11500), 95);
+        particles = [];
+        for (let i = 0; i < count; i++) {
+          // Depth layer: 0 = distant dust, 1 = mid star, 2 = closer luminous ember
+          const layer = i % 3;
+          const speedScale = layer === 0 ? 0.08 : layer === 1 ? 0.16 : 0.28;
+          const radius =
+            layer === 0
+              ? Math.random() * 0.8 + 0.4
+              : layer === 1
+              ? Math.random() * 1.1 + 0.8
+              : Math.random() * 1.4 + 1.1;
+
+          const color =
+            layer === 2
+              ? starColors[Math.floor(Math.random() * starColors.length)]
+              : starColors[0];
+
+          particles.push({
+            x: Math.random() * width,
+            y: Math.random() * height,
+            radius,
+            layer,
+            color,
+            vx: (Math.random() - 0.5) * speedScale,
+            vy: -Math.random() * speedScale - 0.05,
+            baseAlpha: layer === 0 ? 0.28 : layer === 1 ? 0.52 : 0.78,
+            twinklePhase: Math.random() * Math.PI * 2,
+            twinkleSpeed: Math.random() * 0.025 + 0.008,
+          });
+        }
+      }
+
+      function animateParticles() {
+        ctx.clearRect(0, 0, width, height);
+
+        for (let i = 0; i < particles.length; i++) {
+          const p = particles[i];
+          p.x += p.vx;
+          p.y += p.vy;
+          p.twinklePhase += p.twinkleSpeed;
+
+          // Wrap smoothly around screen edges
+          if (p.x < -8) p.x = width + 8;
+          if (p.x > width + 8) p.x = -8;
+          if (p.y < -8) p.y = height + 8;
+          if (p.y > height + 8) p.y = -8;
+
+          const twinkle = 0.65 + 0.35 * Math.sin(p.twinklePhase);
+          const alpha = Math.max(0.08, Math.min(0.95, p.baseAlpha * twinkle));
+
+          // Soft halo on foreground stars
+          if (p.layer === 2) {
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.radius * 2.6, 0, Math.PI * 2);
+            ctx.fillStyle = `rgba(${p.color.r}, ${p.color.g}, ${p.color.b}, ${alpha * 0.16})`;
+            ctx.fill();
+          }
+
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(${p.color.r}, ${p.color.g}, ${p.color.b}, ${alpha})`;
+          ctx.fill();
+        }
+
+        requestAnimationFrame(animateParticles);
+      }
+
+      window.addEventListener('resize', () => {
+        resizeCanvas();
+        createParticles();
+      });
+
+      window.addEventListener('load', () => {
+        resizeCanvas();
+        createParticles();
+        animateParticles();
+      });
+    })();
+
+    // ==========================================
+    // 2. Interactive Script Modal & Clipboard
+    // ==========================================
+    (function initModalAndCopy() {
+      const cards = document.querySelectorAll('.script-card');
+      const modal = document.getElementById('scriptModal');
+      const modalPanel = document.getElementById('modalPanel');
+      const modalTitle = document.getElementById('modalTitle');
+      const modalBadge = document.getElementById('modalBadge');
+      const modalScriptCode = document.getElementById('modalScriptCode');
+      const closeModalBtn = document.getElementById('closeModalBtn');
+      const cancelModalBtn = document.getElementById('cancelModalBtn');
+      const copyScriptBtn = document.getElementById('copyScriptBtn');
+      const toast = document.getElementById('toast');
+      const toastMessage = document.getElementById('toastMessage');
+
+      let toastTimeout = null;
+
+      function showToast(msg) {
+        toastMessage.textContent = msg;
+        toast.classList.remove('opacity-0', 'translate-y-3');
+        toast.classList.add('opacity-100', 'translate-y-0');
+
+        if (toastTimeout) clearTimeout(toastTimeout);
+        toastTimeout = setTimeout(() => {
+          toast.classList.remove('opacity-100', 'translate-y-0');
+          toast.classList.add('opacity-0', 'translate-y-3');
+        }, 2400);
+      }
+
+      function openModal(card) {
+        const title = card.getAttribute('data-title') || 'Script';
+        const tag = card.getAttribute('data-tag') || 'Yuzuha Hub';
+        const accent = card.getAttribute('data-accent') || '#ffffff';
+        const scriptText = card.getAttribute('data-script') || 'loadstring(game:HttpGet("https://yuzuhahub.github.io/loader.lua"))()';
+
+        modalTitle.textContent = title;
+        modalTitle.style.color = accent;
+        modalBadge.textContent = tag;
+        modalScriptCode.textContent = scriptText;
+
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+
+        // Trigger entrance transition
+        requestAnimationFrame(() => {
+          modalPanel.classList.remove('scale-95', 'opacity-0');
+          modalPanel.classList.add('scale-100', 'opacity-100');
+        });
+      }
+
+      function closeModal() {
+        modalPanel.classList.remove('scale-100', 'opacity-100');
+        modalPanel.classList.add('scale-95', 'opacity-0');
+
+        setTimeout(() => {
+          modal.classList.add('hidden');
+          modal.classList.remove('flex');
+        }, 160);
+      }
+
+      function copyCurrentScript() {
+        const textToCopy = modalScriptCode.textContent.trim();
+        try {
+          const tempTextarea = document.createElement('textarea');
+          tempTextarea.value = textToCopy;
+          tempTextarea.setAttribute('readonly', '');
+          tempTextarea.style.position = 'fixed';
+          tempTextarea.style.left = '-9999px';
+          document.body.appendChild(tempTextarea);
+          tempTextarea.select();
+          document.execCommand('copy');
+          document.body.removeChild(tempTextarea);
+          showToast('Script copied to clipboard!');
+        } catch (err) {
+          showToast('Select and copy the script manually.');
+        }
+      }
+
+      cards.forEach((card) => {
+        card.addEventListener('click', () => openModal(card));
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openModal(card);
+          }
+        });
+      });
+
+      closeModalBtn.addEventListener('click', closeModal);
+      cancelModalBtn.addEventListener('click', closeModal);
+      copyScriptBtn.addEventListener('click', copyCurrentScript);
+
+      // Close when tapping backdrop outside modal panel
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) {
+          closeModal();
+        }
+      });
+
+      // Close on Escape key
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+          closeModal();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
